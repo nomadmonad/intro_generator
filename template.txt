@@ -1,0 +1,3 @@
+=================
+このあと、${start_time} から ${speakers_name} さんによる ${title} です。
+${url}
